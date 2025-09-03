@@ -1,0 +1,639 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.container {
+    max-width: 1320px;
+    margin: auto;
+}
+
+.all-center {
+    text-align: center;
+}
+
+.gap-25 {
+    gap: 25PX;
+}
+
+.gap-10 {
+    gap: 10px;
+}
+
+:root {
+    --primary-color: #3f78e0;
+    --color-black: #343f52;
+    --color-grey: #60697b;
+    --color-white: white;
+    --color-purpule: #605dba;
+    --color-light-purpule: #a07cc5;
+    --color-orange: #e2626b;
+    --color-secondary: #f2f3fb;
+    --section-color: #f0f4fd;
+    --color-light-grey: #aab0bc;
+    --light-blue: #e0e9fa;
+    --green: #45c4a0;
+    --light-green: #e1f6f0;
+    --pink: #e668b3;
+    --light-pink: #fbe7f3;
+    --color-rating: #edf2fc;
+    --yellow-color: #fcc032;
+    --light-orange: #fcf0f1;
+    --color-twit: #5daed5;
+    --color-dribble: #e94d88;
+    --insta: #d53581;
+    --color-youtube: #c8332d;
+}
+
+.col-1 {width: 8.33%;}
+.col-2 {width: 16.67%;}
+.col-3 {width: 25%;}
+.col-4 {width: 33.33%;}
+.col-5 {width: 41.67%;}
+.col-6 {width: 50%;}
+.col-7 {width: 58.33%;}
+.col-8 {width: 66.67%;}
+.col-9 {width: 75%;}
+.col-10 {width: 83.33%;}
+.col-11 {width: 91.67;}
+.col-12 {width: 100%}
+
+*[class*="-col-"] {
+    padding: 0 12px;
+}
+
+.cursor {
+    cursor: pointer;
+}
+
+/*-------------------------------------------------------------- header --------------------------------------------------------------*/
+
+header {
+    position: sticky;
+    top: 0;
+    background-color: white;
+}
+
+.padding {
+    padding-top: 15px;
+}
+
+.menu li {
+    color: var(--color-black);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.menu i {
+    color: var(--primary-color);
+    font-size: 18px;
+}
+
+.language-btn {
+    padding: 10px 15px;
+    border: none;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--color-black);
+}
+
+.contact-btn {
+    padding: 15px 30px;
+    background-color: var(--primary-color);
+    color: var(--color-white);
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    margin: 0 10px;
+    transition: all 1s linear;
+}
+
+.contact-btn:hover {
+    transform: translateY(-5px);
+}
+
+.menu-bar {
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.d-none {
+    display: none;
+}
+
+/*-------------------------------------------------------------- bussiness section --------------------------------------------------------------*/
+
+.top-part {
+    margin: auto;
+}
+
+.business {
+    padding-top: 80px;
+}
+
+.main-title {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: var(--color-black);
+}
+
+.sub-title {
+    color: var(--color-grey);
+    margin-bottom: 30px;
+}
+
+.project-btn {
+    padding: 20px 30px;
+    color: var(--color-white);
+    background-color: var(--primary-color);
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    transition: all 1s linear;
+}
+
+.project-btn:hover {
+    transform: translateY(-5px);
+}
+
+.curve-img {
+    margin-top: -75px;
+    width: 100%;
+    color: var(--color-secondary);
+}
+
+.curve-img svg {
+    display: block;
+}
+
+/*-------------------------------------------------------------- clients section --------------------------------------------------------------*/
+
+.clients {
+    background-color: var(--section-color);
+    padding: 50px 0;
+}
+
+.clients h2 {
+    text-transform: uppercase;
+    color: var(--color-light-grey);
+    margin-bottom: 50px;
+    font-size: 18px;
+    padding-top: 50px;
+}
+
+.client {
+    margin: 0 35px;
+}
+
+.services,
+.customers {
+    margin: auto;
+    margin-top: 50px;
+}
+
+.services h2 {
+    font-size: 10px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    color: var(--color-light-grey);
+}
+
+.customers h2 {
+    font-size: 12px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    color: var(--color-light-grey);
+}
+
+.services h3 {
+    font-size: 12px;
+    color: var(--color-black);
+}
+
+/*-------------------------------------------------------------- marketing section --------------------------------------------------------------*/
+
+.social {
+    padding-left: 80px;
+    padding-right: 50px;
+    padding-top: 50px;
+    margin-bottom: 50px;
+}
+
+.thumb-up,
+.web-development {
+    width: 60px;
+    height: 60px;
+    background-color: var(--light-blue);
+    color: var(--primary-color);
+    font-size: 25px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.desc h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: var(--color-black);
+}
+
+.desc p {
+    font-size: 17px;
+    line-height: 30px;
+    color: var(--color-grey);
+    margin-bottom: 15px;
+}
+
+.check li,
+.check-web li,
+.check-content li {
+    font-size: 17px;
+    color: var(--color-grey);
+    margin-bottom: 15px;
+}
+
+.check li i {
+    font-size: 18px;
+    color: var(--color-purpule);
+    margin-right: 10px;
+}
+
+.check-web li i {
+    color: var(--green);
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+.check-content li i {
+    color: var(--pink);
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+.marketing-img {
+    margin-top: 50px;
+}
+
+a {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-top: 5px;
+}
+
+.green {
+    color: var(--green);
+}
+
+.pink {
+    color: var(--pink);
+}
+
+.graphics-symbol {
+    width: 30px;
+    fill: var(--green);
+}
+
+.web-development {
+    background-color: var(--light-green);
+}
+
+.order-1 {
+    order: 1;
+}
+
+.order-2 {
+    order: 2;
+}
+
+.content {
+    background-color: var(--light-pink);
+}
+
+.content svg {
+    fill: var(--pink);
+}
+
+.customers h3 {
+    font-size: 10px;
+}
+
+/*-------------------------------------------------------------- rating section --------------------------------------------------------------*/
+
+.rating-sec {
+    background-color: var(--color-rating);
+    padding: 20px 10px;
+    margin-top: 30px;
+    border-radius: 10px;
+    margin-bottom: 50px;
+}
+
+.image img {
+    border-radius: 47% 53% 53% 47% / 33% 51% 49% 67%;
+}
+
+.star {
+    margin-top: 50px;
+}
+
+.stars {
+    padding-left: 60px;
+}
+
+.stars i {
+    color: var(--yellow-color);
+}
+
+.star-para {
+    line-height: 1.7;
+    font-size: 10px;
+    margin-top: 10px;
+    color: var(--color-grey);
+}
+
+.star h5 {
+    color: var(--color-black);
+    font-size: 14px;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+.star p {
+    font-size: 14px;
+}
+
+.main-banner img {
+    width: 100%;
+}
+
+.second-banner img {
+    width: 100%;
+}
+
+/*-------------------------------------------------------------- projects section --------------------------------------------------------------*/
+
+.project {
+    margin: auto;
+}
+
+.heading h2 {
+    font-size: 12px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    color: var(--color-light-grey);
+}
+
+.heading h3 {
+    font-size: 8px;
+    color: var(--color-black);
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.network {
+    background-color: var(--section-color);
+    margin-bottom: 50px;
+    border-radius: 10px;
+}
+
+.hero-sec img {
+    padding-top: 20px;
+    border-radius: 10px;
+    padding-left: 40px;
+}
+
+.mid-sec img {
+    border-radius: 10px;
+    padding-left: 45px;
+    padding-right: 20px;
+}
+
+/* .wiretree .desc {
+    padding-left: 80px;
+    padding-top: 95px;
+} */
+
+.wiretree .desc h3, .web-design .desc h3, .finance .desc h3 {
+    color: var(--color-black);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.wiretree .desc span, .web-design .desc span, .finance .desc span {
+    color: var(--color-light-grey);
+    font-weight: 600;
+}
+
+.wiretree .desc p, .web-design .desc p, .finance .desc p {
+    margin-top: 15px;
+    font-weight: 400;
+}
+
+.alphine {
+    background-color: var(--section-color);
+    padding: 25px 50px;
+    margin-bottom: 50px;
+}
+
+.wiretree .project-btn {
+    background-color: var(--color-purpule);
+}
+
+.desc {
+    padding-right: 0px;
+    padding-top: 20px;
+}
+
+.skybox {
+    background-color: var(--section-color);
+    padding: 25px 0;
+    padding-left: 45px;
+    margin-bottom: 50px;
+    border-radius: 10px;
+}
+
+.web-design .project-btn {
+    background-color: var(--color-light-purpule);
+}
+
+.web-design .desc {
+    /* padding-left: 80px; */
+    margin-bottom: 50px;
+}
+
+.application .project-btn {
+    background-color: var(--color-orange);
+}
+
+.application .nutshell {
+    background-color: var(--light-orange);
+    padding: 70px 20px 0 20px;
+    margin-bottom: 50px;
+    border-radius: 10px;
+}
+
+.review h3 {
+    color: var(--primary-color);
+    font-size: 20px;
+}
+
+.review p {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-grey);
+    margin-bottom: 15px;
+}
+
+.trusted {
+    padding: 0 100px;
+    margin-bottom: 50px;
+}
+
+.wiretree .card {
+    width: 100%;
+}
+
+.second-banner, .main-banner {
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+
+.projects {
+    width: 100%;
+}
+
+.customer {
+    width: 100%;
+}
+
+.growth {
+    width: 100%;
+}
+
+/*------------------------------------------------------------------------------------------ footer ------------------------------------------------------------------------------------------*/
+
+.last-sec {
+    background-color: var(--section-color);
+    padding-top: 100px;
+}
+
+.sandbox p {
+    font-size: 17px;
+    margin-top: 10px;
+    font-weight: 400;
+    color: var(--color-grey);
+}
+
+.sandbox span {
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--color-grey);
+    margin-bottom: 15px;
+}
+
+.social-apps {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.twitter i {
+    color: var(--color-twit)
+}
+
+.fb i {
+    color: var(--primary-color);
+}
+
+.insta i {
+    color: var(--insta);
+}
+
+.dribbble i {
+    color: var(--color-dribble);
+}
+
+.youtube i {
+    color: var(--color-youtube);
+}
+
+.moonshine h4, .more h4, .newsletter h4 {
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.moonshine .add {
+    font-size: 17px;
+    color: var(--color-grey);
+    padding-right: 150px;
+    line-height: 1.5;
+}
+
+.moonshine span {
+    font-size: 17px;
+    color: var(--color-grey);
+}
+
+.moonshine .ph {
+    font-size: 17px;
+    color: var(--color-grey);
+}
+
+.more ul li {
+    margin-bottom: 5px;
+    font-size: 17px;
+    color: var(--color-grey);
+    font-weight: 400;
+}
+
+.newsletter p {
+    font-size: 17px;
+    color: var(--color-grey);
+    padding-right: 25px;
+    margin-bottom: 20px;
+}
+
+.join .mail {
+    padding: 10px 25px 10px 15px;
+    border: var(--color-light-grey);
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.join .join-btn {
+    padding: 0 15px;
+    border: none;
+    background-color: var(--primary-color);
+    color: var(--color-white);  
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.last-sec {
+    padding-left: 20px;
+}

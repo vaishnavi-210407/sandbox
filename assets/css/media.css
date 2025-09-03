@@ -1,0 +1,476 @@
+@media(min-width:360px) {
+.col-xs-1 {width: 8.33%;}
+.col-xs-2 {width: 16.67%;}
+.col-xs-3 {width: 25%;}
+.col-xs-4 {width: 33.33%;}
+.col-xs-5 {width: 41.67%;}
+.col-xs-6 {width: 50%;}
+.col-xs-7 {width: 58.33%;}
+.col-xs-8 {width: 66.67%;}
+.col-xs-9 {width: 75%;}
+.col-xs-10 {width: 83.33%;}
+.col-xs-11 {width: 91.67;}
+.col-xs-12 {width: 100%;}
+
+    .main-title {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .sub-title {
+        font-size: 8px;
+    }
+
+    .container {
+    max-width: 100%;
+   }
+
+   .services h3 {
+    font-size: 14px;
+   }
+
+   .services h2 {
+    font-size: 10px;
+    margin-bottom: 5px;
+   }
+
+   .customers h2 {
+    font-size: 14px;
+   }
+
+   .customers h3 {
+    font-size: 10px;
+    }
+
+    
+    .stars {
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    .stars ul {
+        justify-content: center;        
+    }
+
+    .star-para {
+    font-size: 14px;
+    margin-top: 12px;
+    }
+
+    .star {
+    margin-top: 35px;
+    }   
+
+    .star h5 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .star p {
+        font-size: 16px;
+    }
+
+    .wiretree .desc, .finance .desc, .web-design .desc, .finance .desc {
+        margin-bottom: 50px;
+        padding-left: 10px;
+    }
+
+    .heading h3 {
+        font-size: 12px;
+    }
+
+    .heading h2 {
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+
+    .rights, .moon, .learn, .subscribe {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+}
+
+@media(min-width:576px) {
+.col-sm-1 {width: 8.33%;}
+.col-sm-2 {width: 16.67%;}
+.col-sm-3 {width: 25%;}
+.col-sm-4 {width: 33.33%;}
+.col-sm-5 {width: 41.67%;}
+.col-sm-6 {width: 50%;}
+.col-sm-7 {width: 58.33%;}
+.col-sm-8 {width: 66.67%;}
+.col-sm-9 {width: 75%;}
+.col-sm-10 {width: 83.33%;}
+.col-sm-11 {width: 91.67;}
+.col-sm-12 {width: 100%;}
+
+    .main-title {
+        font-size: 30px;
+    }
+
+    .sub-title {
+        font-size: 12px;
+    }
+
+    .contact-btn {
+        display: flex;
+    }
+
+    .container {
+        max-width: 540px;
+   }
+
+   .services h3 {
+        font-size: 20px;
+   }
+
+   .services h2 {
+        font-size: 12px;
+        margin-bottom: 5px;
+   }
+
+    .desc h3 {
+        font-size: 28px;
+        margin-bottom: 20px;
+   }
+
+   .desc {
+    padding-right: 80px;
+   }
+
+   .customers h2 {
+        font-size: 16px;
+   }
+
+   .customers h3, .heading h3 {
+    font-size: 18px;
+    }
+
+    .star-para {
+    font-size: 18px;
+    margin-top: 15px;
+    }
+
+    .heading h2 {
+    font-size: 14px;
+    margin-bottom: 10px;
+    }
+
+    .review h3 {
+        font-size: 30px;
+        margin-bottom: 5px;
+    }
+
+    .review p {
+        font-size: 18px;
+    }
+
+    .rating-sec {
+        margin-bottom: 100px;
+    }
+}
+
+@media(min-width:768px) {
+.col-md-1 {width: 8.33%;}
+.col-md-2 {width: 16.67%;}
+.col-md-3 {width: 25%;}
+.col-md-4 {width: 33.33%;}
+.col-md-5 {width: 41.67%;}
+.col-md-6 {width: 50%;}
+.col-md-7 {width: 58.33%;}
+.col-md-8 {width: 66.67%;}
+.col-md-9 {width: 75%;}
+.col-md-10 {width: 83.33%;}
+.col-md-11 {width: 91.67;}
+.col-md-12 {width: 100%;}
+
+    .main-title {
+        font-size: 40px;
+    }
+
+    .sub-title {
+        font-size: 18px;
+    }
+
+    .container {
+    max-width: 720px;
+   }
+
+   .services h3 {
+    font-size: 30px;
+   }
+
+   .services h2 {
+    font-size: 16px;
+    margin-bottom: 5px;
+   }
+
+   .customers h2 {
+    font-size: 17px;
+   }
+
+   .customers h3, .heading h3 {
+    font-size: 24px;
+    }
+
+    .heading h2 {
+    font-size: 17px;
+    margin-bottom: 10px;
+    }
+    
+    .heading h3 {
+    margin-bottom: 50px
+    }
+
+    .review h3 {
+        font-size: 50px;
+        margin-bottom: 5px;
+    }
+
+    .sandbox p {
+        font-size: 17px;
+        margin-top: 15px;
+    }
+
+    .sandbox span {
+    font-size: 17px; 
+    }
+
+    .last-sec {
+    padding-left: 0px;
+    }
+
+    .clients h2 {
+        padding-top: 0px;
+    }
+}
+
+@media(min-width:992px) {
+.col-lg-1 {width: 8.33%;}
+.col-lg-2 {width: 16.67%;}
+.col-lg-3 {width: 25%;}
+.col-lg-4 {width: 33.33%;}
+.col-lg-5 {width: 41.67%;}
+.col-lg-6 {width: 50%;}
+.col-lg-7 {width: 58.33%;}
+.col-lg-8 {width: 66.67%;}
+.col-lg-9 {width: 75%;}
+.col-lg-10 {width: 83.33%;}
+.col-lg-11 {width: 91.67;}
+.col-lg-12 {width: 100%;}
+
+    .main-title {
+        font-size: 52px;
+    }
+
+    .sub-title {
+        font-size: 24px;
+    }
+
+    .container {
+    max-width: 960px;
+   }
+
+   .services h3 {
+    font-size: 36px;
+   }
+
+   .services h2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+   }
+
+   .order-1 {
+    order: 2;
+   }
+
+   .order-2 {
+    order: 1;
+   }
+
+    .defination {
+    width: 100%;
+   }
+
+   .customers h2 {
+    font-size: 18px;
+   }
+
+   .customers h3 {
+    font-size: 30px;
+    }
+
+    .wiretree .desc {
+    padding-left: 80px;
+    padding-top: 95px;
+    }
+
+    .web-design .desc {
+    padding-left: 80px;
+    }
+    
+    .heading h3 {
+    font-size: 30px;
+    }
+
+    .heading h2 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .network {
+        margin-bottom: 80px;
+    }
+
+    .projects {
+    width: 33.33%;
+}
+
+.customer {
+    width: 33.33%;
+}
+
+.growth {
+    width: 33.33%;
+}
+
+    .trusted {
+    padding: 0 100px;
+    }
+
+    .rights, .moon, .learn, .subscribe {
+        width: 33.33%;
+    }
+
+    .moonshine .add {
+    margin-bottom: 10px;
+    }
+
+    .more ul li {
+    margin-bottom: 10px;
+    }
+
+    .moonshine h4, .more h4, .newsletter h4 {
+    margin-bottom: 15px;
+    }
+}
+
+@media(min-width:1200px) {
+.col-xl-1 {width: 8.33%;}
+.col-xl-2 {width: 16.67%;}
+.col-xl-3 {width: 25%;}
+.col-xl-4 {width: 33.33%;}
+.col-xl-5 {width: 41.67%;}
+.col-xl-6 {width: 50%;}
+.col-xl-7 {width: 58.33%;}
+.col-xl-8 {width: 66.67%;}
+.col-xl-9 {width: 75%;}
+.col-xl-10 {width: 83.33%;}
+.col-xl-11 {width: 91.67;}
+.col-xl-12 {width: 100%;}
+
+    .menu {
+        display: flex;
+        gap: 25px;
+    }
+
+    .menu-bar {
+        display: none;
+    }
+
+    .main-title {
+        font-size: 56px;
+        margin-bottom: 20px;
+    }
+
+    .sub-title {
+        font-size: 24px;
+    }
+
+    .container {
+    max-width: 1140px;
+   }
+
+    .logos {
+    display: flex;
+   }
+
+   .services h3 {
+    font-size: 42px;
+   }
+
+   .services h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+   }
+
+   .customers h2 {
+        font-size: 20px;
+   }
+
+   .customers h3 {
+    font-size: 35px;
+    }
+
+    .img {
+        display: flex;
+    }
+
+    .stars {
+    padding-left: 60px;
+    text-align: left;
+    margin-top: 200px;
+    }
+
+    .stars ul {
+        justify-content: left;        
+    }
+
+    .star {
+        margin-top: 50px;
+    }
+
+    .star-para {
+    font-size: 22px;
+    margin-top: 25px;
+    }
+
+    .heading h3 {
+    font-size: 36px;
+    }
+}
+
+@media (min-width: 1400px) {
+.col-xxl-1 {width: 8.33%;}
+.col-xxl-2 {width: 16.67%;}
+.col-xxl-3 {width: 25%;}
+.col-xxl-4 {width: 33.33%;}
+.col-xxl-5 {width: 41.67%;}
+.col-xxl-6 {width: 50%;}
+.col-xxl-7 {width: 58.33%;}
+.col-xxl-8 {width: 66.67%;}
+.col-xxl-9 {width: 75%;}
+.col-xxl-10 {width: 83.33%;}
+.col-xxl-11 {width: 91.67;}
+.col-xxl-12 {width: 100%;}
+
+   .container {
+    max-width: 1320px;
+   }
+
+   .services h3 {
+    font-size: 48px;
+   }
+
+   .order-1 {
+    order: 2;
+   }
+
+   .order-2 {
+    order: 1;
+   }
+
+   .customers h3 {
+    font-size: 45px;
+}
+}
